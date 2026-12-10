@@ -6,6 +6,24 @@ Version history moved out of CLAUDE.md in v35.2 (July 2026) to reduce per-sessio
 
 ---
 
+### v46.31 (2026-12-10) — Financial Model: F-1 visa fees listed in full; WES evaluation removed from the one-time costs
+
+**What:** the Financial Model's "One-Time Setup Costs" box showed a single "F-1 Student Visa (5-year)" line at $535, which was the $185 application fee plus the $350 SEVIS fee. The visa issuance (reciprocity) fee that Australian F-1 applicants also pay was missing. The box now lists the three visa fees separately: application fee (MRV) $185, SEVIS fee (I-901) $350, issuance (reciprocity) fee $815, with a subtotal of $1,350. A "One-time total" row (visa fees plus NCAA registration, excluding the optional SAT) shows $1,485.
+
+**Evidence:** owner-confirmed. The $185 and the $815 were both paid by the owner's family for Olivier's F-1 application, and the consulate's own "Instructions for Online Reciprocity Fee Payment" confirms the reciprocity fee is a separate pay.gov payment, set by the reciprocity schedule, and non-refundable even if paid in error. The $350 SEVIS amount comes from the owner's own fee list and was not re-checked against DHS.
+
+**Also changed:**
+- The WES Credential Evaluation line (about $200) was removed from the one-time costs. Owner ruling: WES is for recognising the degree's credits, not part of the cost of moving, so it does not belong in a move-cost list. The WES wording in the ACU Alignment tab, the Glossary and each school's credit-recognition block is untouched and is still open for the owner to review.
+- The "What are Living Expenses?" card now quotes the same visa total ($1,350) instead of $535.
+
+**Not changed:** no annual cost, 4-year figure, stored school data, score or validator-checked field. The one-time costs stay outside the annual model, as the box already says.
+
+**Checks:** `validate_schools.py` pass, `validate_consistency.js` Issues: 0, local browser check of the Financial Model (Indian Hills selected) shows the new rows with no WES line.
+
+**Found, not fixed:** six schools' local logo files return 404 (`sanjosestate`, `william_penn`, `smc`, `mohave_cc`, `westchester_cc`, `johnson_county_cc` under `assets/logos/`). This happens with and without this change. Their `ICON_OVERRIDES` entries point at files that are not in the repository.
+
+**Open:** the visa fee amounts apply to an Australian passport holder on an F-1. A US$250 "visa integrity fee" legislated in 2025 is not included, because it is not known whether it is being collected from Australians yet.
+
 ### v46.30 (2026-11-28) — JUCO Division I transfer rate measured over one five-year window for all 93 junior colleges
 
 **What:** the owner doubted Indian Hills' stored rate (0.88 a year). It was right for the window used (15 moves over 2008-2024), but each school had a different window and 21 had no rate at all. Owner ruling: one five-year window for every JUCO. Full method and decisions: CLAUDE.md 6C, campaign C1.

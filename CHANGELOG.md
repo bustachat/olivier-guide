@@ -6,6 +6,12 @@ Version history moved out of CLAUDE.md in v35.2 (July 2026) to reduce per-sessio
 
 ---
 
+### v46.32 (2026-12-10) — Target departure changed to 16 February 2027 (Indian Hills offer)
+
+- **Owner change:** Indian Hills made an offer for a February start, so `targetDeparture` in `athletes/olivier.json` is now "16 February 2027" (was "August 2027"). Nothing in `js/` reads this field, so no display or score moved.
+- **Indian Hills Minutes Outlook note:** the sophomore/freshman sentence no longer says Olivier "arrives in August 2027"; it now says the 4 sophomores finish in spring 2027, soon after his February start, and the 9 freshmen return for fall 2027. Counts unchanged.
+- **Deliberately not changed:** the other schools' wording (about 220 data strings and one line of `index.html` say "August 2027") and the Minutes Outlook model (`cleared_before_2027` etc.). Both assume a fall 2027 arrival, which still holds for every school except Indian Hills. Switch the whole guide only if the owner decides to.
+
 ### v46.31 (2026-12-10) — Financial Model: F-1 visa fees listed in full; WES evaluation removed from the one-time costs
 
 **What:** the Financial Model's "One-Time Setup Costs" box showed a single "F-1 Student Visa (5-year)" line at $535, which was the $185 application fee plus the $350 SEVIS fee. The visa issuance (reciprocity) fee that Australian F-1 applicants also pay was missing. The box now lists the three visa fees separately: application fee (MRV) $185, SEVIS fee (I-901) $350, issuance (reciprocity) fee $815, with a subtotal of $1,350. A "One-time total" row (visa fees plus NCAA registration, excluding the optional SAT) shows $1,485.
